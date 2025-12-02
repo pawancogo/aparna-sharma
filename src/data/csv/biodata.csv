@@ -1,0 +1,31 @@
+Section,Field,Your Details,active
+Personal Information,Full Name,Pawan Kumar,TRUE
+Personal Information,Date of Birth,10 March 1995,TRUE
+Personal Information,Gender,Male,TRUE
+Personal Information,Height,,TRUE
+Personal Information,Weight,,TRUE
+Personal Information,Blood Group,B+,TRUE
+Personal Information,Nationality,Indian,TRUE
+Personal Information,Religion / Caste,Hindu,TRUE
+Personal Information,Marital Status,Married,TRUE
+Personal Information,Languages Known,English, Hindi,TRUE
+Personal Information,Contact Number,9876543210,TRUE
+Personal Information,Email ID,pawan.kumar@example.com,TRUE
+Personal Information,Present Address,Bangalore, Karnataka, India,TRUE
+Personal Information,Permanent Address,Varanasi, Uttar Pradesh, India,TRUE
+Family Details,Father's Name,Rajesh Kumar,TRUE
+Family Details,Father's Occupation,Retired Govt. Employee,TRUE
+Family Details,Mother's Name,Sushma Devi,TRUE
+Family Details,Mother's Occupation,Homemaker,TRUE
+Family Details,Siblings,Rohit Kumar, Priya Kumari,TRUE
+Family Details,Spouse Name,Anjali Kumari,TRUE
+Family Details,Children,Aarav Kumar, Diya Kumari,TRUE
+Educational Qualifications,Qualification,Institution / University, Board, Year of Passing, Percentage / Grade,TRUE
+Educational Qualifications,10th,DAV Public School, CBSE, 2010, 88%,TRUE
+Educational Qualifications,12th,DAV Public School, CBSE, 2012, 85%,TRUE
+Educational Qualifications,Graduation (B.Tech),IIT Delhi, 2016, 8.4 CGPA,TRUE
+Educational Qualifications,Post-Graduation (MBA),IIM Bangalore, 2019, 8.7 CGPA,TRUE
+Educational Qualifications,Certification,Full Stack Web Development - Coursera, 2020, Completed,TRUE
+Additional Information,Hobbies / Interests,Reading, Coding, Traveling, Music,TRUE
+Additional Information,Strengths,Leadership, Teamwork, Quick Learner,TRUE
+Additional Information,Weaknesses,Perfectionism,TRUE

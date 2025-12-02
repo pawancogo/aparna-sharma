@@ -1,0 +1,9 @@
+Name,Type,Value,Icon,Active
+Email,email,john.doe@example.com,📧,TRUE
+Phone,phone,+1-234-567-8900,📱,TRUE
+LinkedIn,linkedin,https://linkedin.com/in/johndoe,💼,TRUE
+GitHub,github,https://github.com/johndoe,</>,TRUE
+Twitter,twitter,https://twitter.com/johndoe,🐦,TRUE
+Website,website,https://johndoe.dev,🌐,TRUE
+Portfolio,portfolio,https://portfolio.johndoe.dev,🎨,TRUE
+Location,location,New York, NY, USA,📍,TRUE

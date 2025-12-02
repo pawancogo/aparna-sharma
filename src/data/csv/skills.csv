@@ -1,0 +1,7 @@
+Category,Skills,Icon,Active
+"Product Engineering","Next.js 14, React 18, TypeScript, Edge Runtimes, GraphQL, WebSockets",🧩,TRUE
+"Design Systems","Design tokens, Storybook, Radix UI, Tailwind CSS, Motion Design",🎨,TRUE
+"Cloud & DevOps","AWS (Lambda, CloudFront), Docker, Kubernetes, Terraform, CI/CD, Vercel",☁️,TRUE
+"Data & Observability","PostgreSQL, PlanetScale, Redis, ClickHouse, OpenTelemetry, Datadog",📊,TRUE
+"Experience Strategy","UX research synthesis, Journey mapping, CRO experimentation, Brand systems",🧠,TRUE
+"Collaboration Stack","Linear, Notion, FigJam, Loom, Miro, Slack Automations",🤝,TRUE

@@ -1,0 +1,13 @@
+Name,Description,Technologies,Link,GitHub,Image,Company,Date,Status,Icon,Active
+"Lumen Luxe Commerce OS","- Engineered a composable commerce core serving 1.2M monthly shoppers across 12 locales.
+- Built a merchandising rules engine that personalizes drop campaigns in real time.
+- Automated creative handoff → production pipeline, shrinking launch time from 6 weeks to 9 days.","Next.js, Remix, Shopify Hydrogen, GraphQL, Redis, AWS Lambda, Cloudinary",https://lumenluxe.com,https://github.com/averycollins/lumen-luxe,https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200,"Atlas & Rue Studios",2024-03,Live,🛍️,TRUE
+"Aurora Membership Suite","- Designed a unified membership experience blending loyalty, events, and concierge chat.
+- Shipped a rules-based onboarding flow that lifted paid conversions by 41%.
+- Integrated with Salesforce + Braze to orchestrate 7-channel lifecycle messaging.","React Native, Expo, Node.js, PostgreSQL, Redis Streams, Braze, Salesforce APIs",https://auroramembers.com,https://github.com/averycollins/aurora-suite,https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1200,"Northwind & Co.",2023-09,Live,🌌,TRUE
+"Halo Narrative Engine","- Created an immersive storytelling framework for product launches with scroll-linked motion and WebGL scenes.
+- Authored a reusable animation kit enabling art directors to ship hero experiences without engineering sprints.
+- Achieved 4.7M campaign visits with sub-second interactive load.","Vue 3, Vite, GSAP, Three.js, WebGL, Sanity CMS, Cloudflare Workers",https://halo.studio,https://github.com/averycollins/halo-engine,https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200,"Signal Foundry",2023-01,"Studio IP",✨,TRUE
+"Atelier Portfolio System","- Built the modular portfolio platform you are browsing—powered by a Google Sheets content hub.
+- Includes live theme editor, sheet analysis tooling, and zero-config deployments to Vercel.
+- Enables creators to launch premium-grade sites without touching a CMS UI.","Next.js 14, React Server Components, Tailwind CSS, Radix, Google Sheets API, Vercel KV",https://atelier.studio,https://github.com/averycollins/atelier-portfolio,https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=1200,Personal,2024-01,Live,🎨,TRUE

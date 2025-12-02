@@ -1,0 +1,9 @@
+sheet_name,active,display_name,description,icon,gradient,order
+About,TRUE,About Me,Learn more about me,👤,from-blue-500 to-cyan-500,1
+Skills,TRUE,Skills,My technical expertise,⚡,from-purple-500 to-pink-500,2
+Experience,TRUE,Experience,My work history,💼,from-green-500 to-teal-500,3
+Projects,TRUE,Projects,My portfolio projects,🚀,from-orange-500 to-red-500,4
+Services,TRUE,Services,Services I offer,🎯,from-indigo-500 to-purple-500,5
+Achievements,TRUE,Achievements,My accomplishments,🏆,from-yellow-500 to-orange-500,6
+Biodata,TRUE,Biodata,Personal biodata information,📋,from-teal-500 to-cyan-500,7
+Contacts,TRUE,Contact,Get in touch,📬,from-pink-500 to-rose-500,8
